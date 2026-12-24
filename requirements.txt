@@ -1,0 +1,6 @@
+altair
+duckdb
+pandas
+pdfplumber
+pypdfium2
+streamlit

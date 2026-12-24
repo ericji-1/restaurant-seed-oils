@@ -1,0 +1,71 @@
+term,group
+canola oil,seed_oil
+canola blend frying oil,seed_oil
+rapeseed oil,seed_oil
+soybean oil,seed_oil
+soy oil,seed_oil
+corn oil,seed_oil
+cottonseed oil,seed_oil
+sunflower oil,seed_oil
+sunflower seed oil,seed_oil
+safflower oil,seed_oil
+grape ?seed oil,seed_oil
+rice ?bran oil,seed_oil
+(red|yellow|blue|green) (no\.? ?|#)?\d+( lake)?,additive
+artificial colou?r,additive
+titanium dioxide,additive
+caramel colou?r,additive
+artificial flavou?r,additive
+sucralose,additive
+aspartame,additive
+acesulfame( potassium| k)?,additive
+saccharin,additive
+(sodium|potassium) benzoate,additive
+(potassium sorbate|sorbic acid),additive
+(calcium|sodium) propionate,additive
+sodium (nitrite|nitrate),additive
+(calcium disodium )?edta,additive
+tbhq,additive
+bh[at],additive
+sodium (meta)?bisulfite,additive
+(soy |sunflower )?lecithin,additive
+(mono|di)glyceride,additive
+mono-? ?(and|&) ?diglyceride,additive
+polysorbate ?\d*,additive
+(sodium stearoyl lactylate|datem),additive
+(xanthan|guar|gellan|cellulose|locust bean|carob bean|acacia) gum,additive
+carrageenan,additive
+sugar,added_sugar
+(corn|rice|maple|agave|malt|tapioca|glucose|golden) syrup,added_sugar
+(corn syrup solid|high fructose corn syrup),added_sugar
+dextrose,added_sugar
+fructose,added_sugar
+sucrose,added_sugar
+maltose,added_sugar
+honey,added_sugar
+molasses,added_sugar
+agave( nectar)?,added_sugar
+cane juice,added_sugar
+(apple|grape|pear) juice concentrate,added_sugar
+soy(?! oil| lecithin),legume
+soybean(?! oil),legume
+tofu,legume
+edamame,legume
+peanut,legume
+(?<!green )(?<!vanilla )(?<!coffee )(?<!cocoa )(?<!cacao )(?<!carob )(?<!locust )(?<!soy )bean,legume
+pea,legume
+chickpea,legume
+hummus,legume
+lentil,legume
+(gum arabic|arabic gum),additive
+sodium alginate,additive
+propylene glycol alginate,additive
+sorbitan monostearate,additive
+brominated vegetable oil,additive
+sulfite,additive
+sodium erythorbate,additive
+natamycin,additive
+erythritol,additive
+canola margarine,seed_oil
+propionic acid,additive
+cane syrup,added_sugar
